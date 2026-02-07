@@ -1,43 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { PiFacebookLogoLight, PiWhatsappLogoLight, PiInstagramLogoLight, PiLinkedinLogoLight } from "react-icons/pi";
+import { destination_items, pages_items, utility_items, social_items, email, phone } from "@/lib/data";
 
 export default function Footer() {
-
-    const destination_items = [
-        { label: 'Kenya', href: '/destinations/kenya' },
-        { label: 'Tanzania', href: '/destinations/tanzania' },
-        { label: 'Zanzibar', href: '/destinations/zanzibar' },
-        { label: 'Rwanda', href: '/destinations/rwanda' },
-    ];
-
-    const utility_items = [
-        { label: 'Privacy Policy', href: '/privacy-policy' },
-        { label: 'Terms of Service', href: '/terms-of-service' },
-        { label: 'FAQs', href: '/faq' },
-    ];
-
-    const pages_items = [
-        { label: 'Tours', href: '/tours' },
-        { label: 'Destinations', href: '/destinations' },
-        { label: 'About', href: '/about' },
-        { label: 'Blog', href: '/blog' },
-        { label: 'Contact', href: '/contact' },
-    ];
-
-    const social_items = [
-        { label: 'Facebook', href: 'https://facebook.com/cedroadventuresEA', logo: PiFacebookLogoLight },
-        { label: 'WhatsApp', href: 'https://wa.me/+254721174008', logo: PiWhatsappLogoLight },
-        { label: 'Instagram', href: 'https://www.instagram.com/cedroadventures', logo: PiInstagramLogoLight },
-        { label: 'LinkedIn', href: 'https://www.linkedin.com/company/cedro-adventures', logo: PiLinkedinLogoLight },
-    ];
-
-    const email = { label: "info@cedroadventures.com", href: "mailto:info@cedroadventures.com" };
-    const phone = { label: "(+254) 721 174 008", href: "callto:0721234567" };
-
     return (
         <footer className="flex flex-col justify-between bg-gray-300 text-black min-h-screen px-28 pt-20">
-            
+
             {/* main content - logo + contact + socials + other links */}
             <div className="flex">
 

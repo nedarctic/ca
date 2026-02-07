@@ -5,7 +5,7 @@ import Footer from "@/components/footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Cedro Adventures",
+  title: "Cedro Adventures | Unforgettable travel experiences.",
   description: "Unforgettable travel experiences.",
 };
 
