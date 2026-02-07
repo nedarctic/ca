@@ -36,7 +36,9 @@ export default function Footer() {
     const phone = { label: "(+254) 721 174 008", href: "callto:0721234567" };
 
     return (
-        <footer className="bg-gray-300 text-black min-h-screen px-28 pt-20">
+        <footer className="flex flex-col justify-between bg-gray-300 text-black min-h-screen px-28 pt-20">
+            
+            {/* main content - logo + contact + socials + other links */}
             <div className="flex">
 
                 {/* logo + contact + socials section */}
@@ -101,9 +103,9 @@ export default function Footer() {
             </div>
 
             {/* horizontal line + copyright */}
-            <div className="mt-6 flex flex-col items-center justify-center">
-                <hr className="w-full border-black border" />
-                <div className="text-center text-gray-600 text-sm pt-4">© {new Date().getFullYear()} Cedro Adventures. All rights reserved.</div>
+            <div className="py-1 space-y-1 flex flex-col items-center justify-center">
+                <hr className="w-full border-gray-400 border" />
+                <div className="text-center text-gray-600 text-sm">© {new Date().getFullYear()} Cedro Adventures. All rights reserved.</div>
             </div>
 
         </footer>
