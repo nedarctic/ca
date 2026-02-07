@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { poppins, roboto } from "@/ui/fonts";
+import { roboto } from "@/ui/fonts";
 import Header from "@/components/header";
+import Footer from "@/components/footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -16,10 +17,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${poppins.className} ${roboto.className} antialiased`}
+        className={`${roboto.className} antialiased`}
       >
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );
