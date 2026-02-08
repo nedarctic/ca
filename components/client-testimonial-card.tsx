@@ -1,0 +1,1 @@
+export function ClientTestimonialCard ({name, testimonial, country, image}: {name: string; image: string; testimonial: string; country: string}) {}
