@@ -1,0 +1,1 @@
+export function TravelStoryCard ({image, title, story, date}: {image: string; title: string; story: string; date: string}) {}
