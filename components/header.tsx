@@ -8,7 +8,7 @@ export default function Header() {
         { label: 'Tours', href: '/tours' },
         { label: 'Destinations', href: '/destinations' },
         { label: 'About', href: '/about' },
-        { label: 'Blog', href: '/blog' },
+        { label: 'Blog', href: '/blogs' },
         { label: 'Contact', href: '/contact' },
     ];
 

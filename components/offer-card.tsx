@@ -6,7 +6,7 @@ export function OfferCard ({Logo, title, description, image, image_right}: {Logo
         <div className="flex items-start justify-center border-2 border-black w-3/4 h-96">
 
             {/* offer left image */}
-            {!image_right === true && (<div className="relative h-full w-3/5">
+            {!image_right && (<div className="relative h-full w-3/5">
                 <Image src={image} alt={title} fill priority className="object-cover" />
             </div>)}
             
@@ -18,7 +18,7 @@ export function OfferCard ({Logo, title, description, image, image_right}: {Logo
             </div>
 
             {/* offer right image */}
-            {image_right === true && (<div className="relative h-full w-3/5">
+            {image_right && (<div className="relative h-full w-3/5">
                 <Image src={image} alt={title} fill priority className="object-cover" />
             </div>)}
         </div>

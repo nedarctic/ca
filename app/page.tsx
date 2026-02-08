@@ -13,6 +13,8 @@ import { PopularDestinationCard } from "@/components/popular-destination-card";
 import { SectionHeadline } from "@/components/section-headline";
 import { ViewMore } from "@/components/view-more";
 import { PopularTourCard } from "@/components/popular-tour-card";
+import { ClientTestimonialCard } from "@/components/client-testimonial-card";
+import { TravelStoryCard } from "@/components/travel-story-card";
 
 export default function Home() {
   return (
@@ -74,10 +76,10 @@ export default function Home() {
       </section>
 
       {/* WHAT WE OFFER SECTION */}
-      <section className="flex flex-col items-center justify-center min-h-screen w-full bg-white/30 py-40">
+      <section className="flex flex-col items-center justify-center min-h-screen w-full bg-white/30 py-16">
 
         {/* intro text */}
-        <p className="font-normal text-3xl text-black border border-black py-16 px-32 mb-10 w-3/4">
+        <p className="font-normal text-3xl text-black border border-black py-16 px-32 my-10 w-3/4">
           At Cedro Adventures, we believe that travel is more than just visiting new places, it's about embarking on transformative journeys, creating lasting memories, and forging meaningful connections with the world around us.
         </p>
 
@@ -95,7 +97,7 @@ export default function Home() {
       </section>
 
       {/* POPULAR DESTINATIONS SECTION */}
-      <section className="flex flex-col items-center justify-start min-h-screen w-full bg-black py-10">
+      <section className="flex flex-col items-center justify-start min-h-screen w-full bg-black py-16">
 
         {/* popular destinations headline */}
         <SectionHeadline title={"Popular Destinations"} color={"white"} />
@@ -116,10 +118,10 @@ export default function Home() {
       </section>
 
       {/* POPULAR TOURS SECTION */}
-      <section className="flex flex-col items-center justify-center min-h-screen w-full bg-white/30 py-40">
+      <section className="flex flex-col items-center justify-center min-h-screen w-full bg-white/30 py-16">
 
         {/* intro text */}
-        <p className="font-normal text-3xl text-black border border-black py-16 px-32 w-3/4 mb-10">
+        <p className="font-normal text-3xl text-black border border-black py-16 px-32 w-3/4 my-10">
           We offer a diverse range of activities designed to cater to every traveler's interests, passions, and preferences. Whether you're seeking cultural immersion, outdoor adventure, culinary delights, or relaxation, we have the perfect activities to enhance your travel experience.
         </p>
 
@@ -142,15 +144,39 @@ export default function Home() {
       </section>
 
       {/* WHAT OUR CLIENTS SAY SECTION */}
-      <section className="min-h-screen flex flex-col items-center justify-center py-10 w-full bg-black">
+      <section className="min-h-screen flex flex-col items-center justify-center w-full bg-black py-16">
 
         {/* section headline */}
         <SectionHeadline title={"What our clients say"} color={"white"} />
 
+        {/* carousel with travel story cards */}
+
+        <div className="flex flex-col space-y-8">
+          <ClientTestimonialCard image_right={true} image={"/client-testimonials/client1.jpg"} name={"Melinda P."} testimonial={"Cedro Adventures made my holiday! The trip to Maasai Mara and Amboseli were truly life changing for me. The itinerary was so well put together and the general service from the experts from Cedro Adventures was one of the best."} country={"USA"} />
+          <ClientTestimonialCard image_right={false} image={"/client-testimonials/client2.jpg"} name={"Selina W."} testimonial={"Cedro Adventures are the best! What I loved most was their attention to detail in their service. The itinierary was great, I personally recommend Kenya Luxury Safari, which entails a safari to the Maasai Mara and Lake Nakuru, a total experience!"} country={"France"} />
+          <ClientTestimonialCard image_right={true} image={"/client-testimonials/client3.jpg"} name={"Jack H."} testimonial={"I highly recommend travelling with Cedro Adventures. They are highly professional and take their service seriously. Trust me, coming from a poor tour agency safari experience, Cedro Adventures were such a breather. I don't know why I hadn't already heard of them."} country={"Canada"} />
+        </div>
+
       </section>
 
       {/* OUR TRAVEL STORIES SECTION */}
-      <section></section>
+      <section className="min-h-screen flex flex-col items-center justify-center w-full bg-gray-300 py-16">
+
+        {/* section headline  */}
+        <SectionHeadline color={"black"} title="Our travel stories" />
+
+        {/* grid with travel story cards */}
+        <div className="flex flex-col justify-center items-center">
+          <div className="grid grid-cols-2 gap-8">
+            <TravelStoryCard date={"March 30, 2024"} image={"/travel-stories/amboseli.jpg"} story={"A magical safari experience is a quite relative experience as a lot of people like to argue. However, a safari through the vast Amboseli savannah shatters every expectation one had in mind."} title={"Magical Safari Experience with Cedro Adventures at Amboseli"} />
+            <TravelStoryCard date={"July 12, 2024"} image={"/travel-stories/rwanda.jpg"} story={"Everyone thinks they love wildlife nature until they visit Rwanda, then they fall in love with it all over again but this time, Rwanda-style. The majestic gorillas not only dominate the forested Rwandan hilly ranges at the Volcanes but also the hearts of everyone who visits."} title={"Gorillas in the Mist with Cedro Adventures"} />
+            <TravelStoryCard date={"August 08, 2025"} image={"/travel-stories/zanzibar.jpg"} story={"Zanzibar has a way to steal anyone's heart, including anyone claiming to be introverted. The Zanzibar Archipellago experience with Cedro Adventures will take your breath away. This isn't a promise - it's guaranteed."} title={"Explore the beauty of Zanzibar with Cedro Adventures"} />
+          </div>
+
+          <ViewMore path={"blogs"} color={"black"} />
+        </div>
+
+      </section>
 
     </main>
   );
