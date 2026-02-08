@@ -26,7 +26,7 @@ export default function Home() {
         {/* background gif */}
         <div className="absolute inset-0 h-11/12">
           <Image
-            src="/gifs/big cats hunting zebra.gif"
+            src="/gifs/big-cats-hunting-zebra.gif"
             alt="Animals leaping in the savannah Wild"
             className="object-cover"
             fill
@@ -131,9 +131,9 @@ export default function Home() {
         {/* grid with popular tour cards */}
         <div className="flex flex-col justify-center items-center">
           <div className="grid grid-cols-2 gap-10">
-            <PopularTourCard title={"4-Days Maasai Mara Kenyan Safari"} destination={"Kenya"} duration={"4 Days / 3 Nights"} dates={"Anytime"} price={"From USD $1,371.00"} image={"/popular-tours/maasai mara.jpg"} group_size={"Max 16 People"} special_offer={true} link="https://cedroadventures.safarioffice.app/tour-7d077049318df-98e3bba/online" />
+            <PopularTourCard title={"4-Days Maasai Mara Kenyan Safari"} destination={"Kenya"} duration={"4 Days / 3 Nights"} dates={"Anytime"} price={"From USD $1,371.00"} image={"/popular-tours/maasai-mara.jpg"} group_size={"Max 16 People"} special_offer={true} link="https://cedroadventures.safarioffice.app/tour-7d077049318df-98e3bba/online" />
             <PopularTourCard title={"3-day Kenyan wildlife Safari"} destination={"Kenya"} duration={"3 Days / 2 Nights"} dates={"Anytime"} price={"From: USD $1,059.00"} image={"/popular-tours/amboseli.jpg"} group_size={"Max 20 People"} link="https://cedroadventures.safarioffice.app/tour-1548196002e2d-ae6e84269f6d/online" />
-            <PopularTourCard title={"Kenya Luxury Safari Experience"} destination={"Kenya"} duration={"6 Days / 5 Nights"} dates={"Anytime"} price={"From: USD $3,290.00"} image={"/popular-tours/kenya luxury.jpg"} group_size={"Max 16 People"} link="https://cedroadventures.safarioffice.app/tour-70c7947218e92-33ce/online" />
+            <PopularTourCard title={"Kenya Luxury Safari Experience"} destination={"Kenya"} duration={"6 Days / 5 Nights"} dates={"Anytime"} price={"From: USD $3,290.00"} image={"/popular-tours/kenya-luxury.jpg"} group_size={"Max 16 People"} link="https://cedroadventures.safarioffice.app/tour-70c7947218e92-33ce/online" />
           </div>
 
           {/* horizontal line and view more tours */}

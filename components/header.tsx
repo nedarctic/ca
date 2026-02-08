@@ -17,9 +17,9 @@ export default function Header() {
             <div className="flex items-center h-15 px-6">
 
                 {/* logo */}
-                <div className="flex w-1/3 justify-start">
+                <Link href={"/"} className="flex w-1/3 justify-start">
                     <Image src="/logos/cedroadventureslogo.svg" alt="Cedro Adventures Logo" width={40} height={40} />
-                </div>
+                </Link>
 
                 {/* header items map */}
                 <div className="flex w-1/3 justify-center">
