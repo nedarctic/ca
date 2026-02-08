@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { FaArrowRightLong } from "react-icons/fa6";
 import { TiStarFullOutline } from "react-icons/ti";
+import { FaArrowRightLong } from "react-icons/fa6";
 import { FaTripadvisor } from "react-icons/fa";
 import { GrSchedulePlay } from "react-icons/gr";
 import { TbArrowGuideFilled } from "react-icons/tb";
@@ -9,26 +9,31 @@ import { MdOutlineGroups2 } from "react-icons/md";
 import Image from "next/image";
 import { social_items } from "@/lib/data";
 import { OfferCard } from "@/components/offer-card";
+import { PopularDestinationCard } from "@/components/popular-destination-card";
+import { SectionHeadline } from "@/components/section-headline";
+import { ViewMore } from "@/components/view-more";
+import { PopularTourCard } from "@/components/popular-tour-card";
 
 export default function Home() {
   return (
-    <main className="min-h-screen flex flex-col items-center bg-white dark:bg-black">
+    <main className="min-h-screen flex flex-col items-center bg-white dark:bg-black w-full">
 
-      {/* landing page section */}
-      <section id="hero" className="relative flex flex-col w-full items-center justify-center min-h-screen overflow-hidden">
+      {/* LANDING PAGE SECTION */}
+      <section id="hero" className="relative flex flex-col w-full items-center justify-center h-screen overflow-hidden">
 
         {/* background gif */}
-        <div className="absolute inset-0">
+        <div className="absolute inset-0 h-11/12">
           <Image
             src="/gifs/big cats hunting zebra.gif"
             alt="Animals leaping in the savannah Wild"
             className="object-cover"
             fill
+            priority
           />
         </div>
 
         {/* dark overlay */}
-        <div className="absolute inset-0 bg-black/40 z-10" />
+        <div className="absolute h-11/12 inset-0 bg-black/40 z-10" />
 
         {/* landing page main content */}
         <div className="flex flex-col justify-center items-center flex-1 text-center space-y-5 mb-20 z-20">
@@ -39,7 +44,7 @@ export default function Home() {
         </div>
 
         {/* landing page bottom details */}
-        <div className="flex items-center justify-between place-self-end w-full px-20 pb-8 z-20">
+        <div className="flex items-center justify-between place-self-end w-full px-20 pb-18 z-20">
 
           {/* online rating */}
           <Link href="https://www.tripadvisor.com/Attraction_Review-g294207-d32985892-Reviews-Cedro_Adventures-Nairobi.html" target="_blank" className="flex items-center space-x-2">
@@ -68,19 +73,19 @@ export default function Home() {
         </div>
       </section>
 
-      {/* what we offer section */}
+      {/* WHAT WE OFFER SECTION */}
       <section className="flex flex-col items-center justify-center min-h-screen w-full bg-white/30 py-40">
 
         {/* intro text */}
-        <p className="font-normal text-3xl text-black border border-black py-16 px-32 w-3/4">
+        <p className="font-normal text-3xl text-black border border-black py-16 px-32 mb-10 w-3/4">
           At Cedro Adventures, we believe that travel is more than just visiting new places, it's about embarking on transformative journeys, creating lasting memories, and forging meaningful connections with the world around us.
         </p>
 
         {/* what we offer headline */}
-        <div className="flex items-center justify-center space-x-4 w-full mt-40"><hr className="border-2 border-yellow-400 w-1/3" /> <p className="font-bold text-black text-4xl">What We Offer</p><hr className="border-2 border-yellow-400 w-1/3" /></div>
+        <SectionHeadline title={"What We Offer"} color={"black"} />
 
         {/* offer cards */}
-        <div className="flex flex-col items-center justify-center mt-20 space-y-16">
+        <div className="flex flex-col items-center justify-center space-y-16">
           <OfferCard image_right={true} Logo={GrSchedulePlay} title={"Expertly Crafted Itineraries"} description={"Our team of travel experts meticulously designs each itinerary to showcase the best of Africa, combining must-see landmarks with hidden gems and authentic experiences."} image={"/offers/offer1.jpg"} />
           <OfferCard image_right={false} Logo={TbArrowGuideFilled} title={"Local Insights and Guides"} description={"Venture tours are led by knowledgeable local guides who provide insider insights, historical context, and personal anecdotes, enriching your travel experience and fostering meaningful connections."} image={"/offers/offer2.jpg"} />
           <OfferCard image_right={true} Logo={MdOutlineLocalHotel} title={"Comfortable Accommodations"} description={"Relax and recharge in carefully selected accommodations ranging from boutique hotels to charming bed and breakfasts, all chosen for their comfort, convenience, and local charm."} image={"/offers/offer3.jpg"} />
@@ -89,13 +94,62 @@ export default function Home() {
 
       </section>
 
-      {/* popular tours section */}
-      <section></section>
+      {/* POPULAR DESTINATIONS SECTION */}
+      <section className="flex flex-col items-center justify-start min-h-screen w-full bg-black py-10">
 
-      {/* what our clients say section */}
-      <section></section>
+        {/* popular destinations headline */}
+        <SectionHeadline title={"Popular Destinations"} color={"white"} />
 
-      {/* our travel stories section */}
+        {/* grid with popular destination cards */}
+        <div className="flex flex-col justify-center items-center">
+          <div className="grid grid-cols-2 gap-8 w-full">
+            <PopularDestinationCard image={"/popular-destinations/kenya.jpg"} destination={"Kenya"} tours={1} />
+            <PopularDestinationCard image={"/popular-destinations/rwanda.jpg"} destination={"Rwanda"} tours={1} />
+            <PopularDestinationCard image={"/popular-destinations/tanzania.jpg"} destination={"Tanzania"} tours={1} />
+            <PopularDestinationCard image={"/popular-destinations/zanzibar.jpg"} destination={"Zanzibar"} tours={1} />
+          </div>
+
+          {/* horizontal line & view all destinations button  */}
+          <ViewMore path={"destinations"} color={"white"} />
+        </div>
+
+      </section>
+
+      {/* POPULAR TOURS SECTION */}
+      <section className="flex flex-col items-center justify-center min-h-screen w-full bg-white/30 py-40">
+
+        {/* intro text */}
+        <p className="font-normal text-3xl text-black border border-black py-16 px-32 w-3/4 mb-10">
+          We offer a diverse range of activities designed to cater to every traveler's interests, passions, and preferences. Whether you're seeking cultural immersion, outdoor adventure, culinary delights, or relaxation, we have the perfect activities to enhance your travel experience.
+        </p>
+
+        {/* popular tours headline */}
+        <SectionHeadline title={"Popular Tours"} color={"black"} />
+
+        {/* grid with popular tour cards */}
+        <div className="flex flex-col justify-center items-center">
+          <div className="grid grid-cols-2 gap-10">
+            <PopularTourCard title={"4-Days Maasai Mara Kenyan Safari"} destination={"Kenya"} duration={"4 Days / 3 Nights"} dates={"Anytime"} price={"From USD $1,371.00"} image={"/popular-tours/maasai mara.jpg"} group_size={"Max 16 People"} special_offer={true} link="https://cedroadventures.safarioffice.app/tour-7d077049318df-98e3bba/online" />
+            <PopularTourCard title={"3-day Kenyan wildlife Safari"} destination={"Kenya"} duration={"3 Days / 2 Nights"} dates={"Anytime"} price={"From: USD $1,059.00"} image={"/popular-tours/amboseli.jpg"} group_size={"Max 20 People"} link="https://cedroadventures.safarioffice.app/tour-1548196002e2d-ae6e84269f6d/online" />
+            <PopularTourCard title={"Kenya Luxury Safari Experience"} destination={"Kenya"} duration={"6 Days / 5 Nights"} dates={"Anytime"} price={"From: USD $3,290.00"} image={"/popular-tours/kenya luxury.jpg"} group_size={"Max 16 People"} link="https://cedroadventures.safarioffice.app/tour-70c7947218e92-33ce/online" />
+          </div>
+
+          {/* horizontal line and view more tours */}
+          <ViewMore path={"tours"} color={"black"} />
+
+        </div>
+
+      </section>
+
+      {/* WHAT OUR CLIENTS SAY SECTION */}
+      <section className="min-h-screen flex flex-col items-center justify-center py-10 w-full bg-black">
+
+        {/* section headline */}
+        <SectionHeadline title={"What our clients say"} color={"white"} />
+
+      </section>
+
+      {/* OUR TRAVEL STORIES SECTION */}
       <section></section>
 
     </main>
